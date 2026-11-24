@@ -102,8 +102,8 @@ td a { color: #9fc2ff; font-size: 12px; white-space: nowrap; }
 @media (prefers-reduced-motion:reduce) { * { scroll-behavior: auto !important; } }
 
 /* Electric blue surfaces with a single Lumi yellow accent. */
-:root { --accent: #32b5ff; --line: #24415b; --panel: #101d2b; --lumi: #ffe44d; background: #080e17; }
-body { background: radial-gradient(ellipse at 50% 0, #102438 0, #080e17 65%); min-height: 100vh; }
+:root { --accent: #32b5ff; --line: #24415b; --panel: #101d2b; --lumi: #ffe44d; background: #101322; }
+body { background: radial-gradient(ellipse at top, #303151, transparent 65%); min-height: 100vh; }
 .pane { border: 1px solid var(--accent); border-radius: 12px; box-shadow: 0 0 0 1px #32b5ff12, 0 0 22px #009dff14; }
 .pane:focus-within { border-color: #7dd8ff; box-shadow: 0 0 0 2px #32b5ff55, 0 0 26px #009dff25; }
 .pane-heading { background: #102338; border-bottom-color: #32b5ff55; flex-wrap: wrap; }
