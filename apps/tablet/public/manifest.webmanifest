@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1017",
-  "theme_color": "#0b1017",
+  "background_color": "#101322",
+  "theme_color": "#101322",
   "description": "붙여넣기, 요약 1, 필터 요약 2, 복사와 선택 Drive 저장을 한 화면에서.",
   "categories": ["productivity", "utilities"],
   "icons": [
