@@ -102,17 +102,17 @@ td a { color: #9fc2ff; font-size: 12px; white-space: nowrap; }
 @media (prefers-reduced-motion:reduce) { * { scroll-behavior: auto !important; } }
 
 /* Electric blue surfaces with a single Lumi yellow accent. */
-:root { --accent: #32b5ff; --line: #24415b; --panel: #101d2b; --lumi: #ffe44d; background: #101322; }
+:root { --accent: #ffe7a0; --line: #24415b; --panel: #171b30; --lumi: #ffe44d; background: #101322; }
 body { background: radial-gradient(ellipse at top, #303151, transparent 65%); min-height: 100vh; }
-.pane { border: 1px solid var(--accent); border-radius: 12px; box-shadow: 0 0 0 1px #32b5ff12, 0 0 22px #009dff14; }
-.pane:focus-within { border-color: #7dd8ff; box-shadow: 0 0 0 2px #32b5ff55, 0 0 26px #009dff25; }
-.pane-heading { background: #102338; border-bottom-color: #32b5ff55; flex-wrap: wrap; }
+.pane { border: 1px solid var(--accent); border-radius: 12px; box-shadow: 0 0 0 1px #ffe7a012, 0 0 22px #ffe7a014; }
+.pane:focus-within { border-color: #fff1c4; box-shadow: 0 0 0 2px #ffe7a055, 0 0 26px #ffe7a025; }
+.pane-heading { background: #20243b; border-bottom-color: #ffe7a055; flex-wrap: wrap; }
 .pane-tools { display: flex; flex-wrap: wrap; gap: 8px; }
-.pane-heading button { border-color: #32b5ff80; background: #112c43; color: #c8eeff; }
-button:hover:not(:disabled), .file-button:hover { border-color: var(--accent); background: #1d3b54; }
-button.primary { color: #06121e; box-shadow: 0 3px 16px #009dff20; }
-button.primary:hover:not(:disabled) { background: #76d2ff; }
-button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline-color: #42c7ff; }
+.pane-heading button { border-color: #ffe7a080; background: #252940; color: #c8eeff; }
+button:hover:not(:disabled), .file-button:hover { border-color: var(--accent); background: #34364b; }
+button.primary { color: #06121e; box-shadow: 0 3px 16px #ffe7a020; }
+button.primary:hover:not(:disabled) { background: #fff1c4; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline-color: #ffe7a0; }
 .small, button, .file-button, .status, .settings summary, .settings-grid label:not(.check) { font-size: 14px; }
 .pane-meta, .help, .footnote { font-size: 13px; }
 h2 { font-size: 16px; }
@@ -128,13 +128,13 @@ h2 { font-size: 16px; }
 .decision-board td { vertical-align: top; }
 .decision-board th:nth-child(2) { width: auto; }
 
-.privacy-panel { margin: 0 0 20px; padding: 16px 20px; border: 1px solid #32b5ff80; border-radius: 10px; background: #102338; }
+.privacy-panel { margin: 0 0 20px; padding: 16px 20px; border: 1px solid #ffe7a080; border-radius: 10px; background: #20243b; }
 .privacy-switch { display: flex; align-items: center; gap: 10px; width: fit-content; min-height: 44px; color: #ecf7ff; font-size: 17px; font-weight: 650; cursor: pointer; }
-.privacy-switch input { min-height: 0; width: 20px; height: 20px; margin: 0; accent-color: #32b5ff; cursor: pointer; }
+.privacy-switch input { min-height: 0; width: 20px; height: 20px; margin: 0; accent-color: #ffe7a0; cursor: pointer; }
 .privacy-description { margin: 2px 0 14px 30px; color: #b9d1e3; font-size: 14px; line-height: 1.6; }
 .privacy-terms label { display: block; margin-bottom: 7px; color: #cee2f1; font-size: 14px; }
 .privacy-terms input { width: 100%; }
-.copy-fallback { width: 100%; min-height: 110px; margin-bottom: 14px; padding: 14px; background: #102338; color: #edf7ff; border: 1px solid var(--accent); font-size: 16px; }
+.copy-fallback { width: 100%; min-height: 110px; margin-bottom: 14px; padding: 14px; background: #20243b; color: #edf7ff; border: 1px solid var(--accent); font-size: 16px; }
 @media (max-width:760px) { .privacy-panel { padding: 14px 16px; } .privacy-switch { font-size: 16px; } .privacy-description { margin-left: 0; } }
 
 .lumi-link { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; margin-left: 14px; text-decoration: none; }
@@ -143,18 +143,24 @@ h1 .lumi-link-label { display: block; max-width: 125px; color: #d2bee9; font-siz
 .lumi-link:hover .lumi-link-label { color: #ffe587; text-decoration: underline; }
 @media (max-width:760px) { .lumi-link { margin-left: 8px; gap: 4px; } .lumi-link .lumi { width: 52px; height: 59px; } h1 .lumi-link-label { max-width: 105px; font-size: 11px; } }
 :root .engine-panel{margin:0 0 18px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--panel,#fff);color:var(--text,#263738)}
-.todo-pane { border:2px solid #e5ff00; box-shadow:0 0 0 1px #e5ff0040,0 0 24px #e5ff0026; }
-.todo-pane:focus-within { border-color:#edff5a; box-shadow:0 0 0 2px #e5ff0060,0 0 28px #e5ff0033; }
-.todo-pane .pane-heading { background:#242b12; border-bottom-color:#e5ff0080; }
-.todo-pane h2 { display:flex; align-items:center; gap:9px; color:#e5ff00; }
+.todo-pane { border:2px solid #ffe7a0; box-shadow:0 0 0 1px #ffe7a040,0 0 24px #ffe7a026; }
+.todo-pane:focus-within { border-color:#fff1c4; box-shadow:0 0 0 2px #ffe7a060,0 0 28px #ffe7a033; }
+.todo-pane .pane-heading { background:#24283e; border-bottom-color:#ffe7a080; }
+.todo-pane h2 { display:flex; align-items:center; gap:9px; color:#ffe7a0; }
 .todo-lumi { width:38px; height:44px; object-fit:contain; }
-.todo-pane .pane-heading button { border-color:#e5ff00; color:#e5ff00; background:#242b12; }
+.todo-pane .pane-heading button { border-color:#ffe7a0; color:#ffe7a0; background:#24283e; }
 .research-section { margin:22px 0; padding:18px; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
 .research-section details { padding:12px 0; border-top:1px solid var(--line); }
 .research-section summary { cursor:pointer; min-height:44px; padding:10px 0; }
-.research-section textarea { width:100%; min-height:170px; padding:14px; background:#0b1521; color:#e3edf7; border:1px solid var(--line); font-size:16px; line-height:1.7; }
+.research-section textarea { width:100%; min-height:170px; padding:14px; background:#101322; color:#e3edf7; border:1px solid var(--line); font-size:16px; line-height:1.7; }
 .research-item { padding:12px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; white-space:pre-wrap; }
 .research-item p { margin:8px 0; line-height:1.7; }
 .research-item button { margin:4px 0; }
 .research-section .saved-heading { flex-wrap:wrap; gap:12px; }
 .engine-panel h2{margin:0 0 10px}.engine-panel label{display:block;margin:10px 0 6px;font-size:14px}.engine-panel select,.engine-panel input:not([type=file]){width:100%;max-width:560px}.engine-panel button{margin:10px 0}.engine-panel .help{font-size:14px}.engine-panel input[type=file]{max-width:100%}
+
+/* Warm starlight palette shared with Lumi and tarot. */
+:root{font-family:ui-rounded,"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color:#f4eee3;--line:#ffe7a066;--muted:#d5d3dc}
+input,select,.pane textarea,.pane textarea[readonly]{background:#101322;color:#fff8e7}
+.pane-heading button,.privacy-description,.privacy-terms label,.pane-meta,.help,.footnote,.status{color:#e3dfdf}
+.pane h2,.privacy-switch{color:#fff0b8}
