@@ -1,8 +1,8 @@
 # 개인정보 마스킹 재사용 기록
 
-사용자 요청에 따라 ai-security-architecture의 Privacy Output Guard를 정적 브라우저 앱에 이식했다.
+사용자 요청에 따라 비공개 보안 저장소의 Privacy Output Guard를 정적 브라우저 앱에 이식했다.
 
-- 원본: [policy_core.py / mask_personal_data](https://github.com/ai-agent-orchestrator/ai-security-architecture/blob/00dfd55e4b25161a3d23680c5a896bd7808a1487/python-security-actions/app/security/policy_core.py)
+- 원본: 비공개 저장소의 policy_core.py / mask_personal_data
 - 원본 브랜치: feat/python-security-actions. 기본 main은 당시 설계 문서 중심이다.
 - 이식 버전: legal-pii-2026-11-09-v1-browser-1.
 - 위치: src/core/privacy-guard.js, 기존 outbound 경계: src/core/masking.js.
