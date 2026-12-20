@@ -1,4 +1,4 @@
-// Browser port of the user's ai-security-architecture Privacy Output Guard.
+// Browser port of the user's private Privacy Output Guard.
 // Source: feat/python-security-actions @ 00dfd55e4b25161a3d23680c5a896bd7808a1487
 // python-security-actions/app/security/policy_core.py: mask_personal_data.
 // Detection uses NFKC/Cf normalization; replacements touch ORIGINAL spans only.
